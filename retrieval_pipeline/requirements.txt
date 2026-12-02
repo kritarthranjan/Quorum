@@ -3,7 +3,7 @@
 #           python -m playwright install chromium      (optional: JS-rendered pages)
 
 # ── ML (CPU) — numpy must stay < 2 for torch 2.3 ──────────────────────────────
-numpy==1.26.4
+numpy==2.5.5
 torch==2.15.0
 sentence-transformers==3.0.1
 transformers==4.41.1
